@@ -1,7 +1,7 @@
 # The Keeper as an Outlet: What the Goalkeeper Adds, and What Using Him Costs
 
 **Analytics Cup 2.0, Football. Minhyuck Oh (University of Minnesota)**
-Video: https://youtu.be/c6ebygSxt4g · Code: https://github.com/ohminhyuck/keeper-outlet
+Video: https://youtu.be/iNzhiThyI_s · Scene explorer: https://ohminhyuck.github.io/keeper-outlet/ · Code: https://github.com/ohminhyuck/keeper-outlet
 
 ## Question
 
