@@ -1,0 +1,442 @@
+{
+  "all_pressure": {
+    "n": 3141,
+    "n_keeper_passes": 373,
+    "n_matches": 20,
+    "loss_5s": {
+      "att": -0.12754746734766811,
+      "treated_rate": 0.08579088471849866,
+      "counterfactual_rate": 0.21333835206616678,
+      "ci95": [
+        -0.1679377533037897,
+        -0.09256284071693707
+      ],
+      "p_two_sided": 0.0,
+      "raw_difference": -0.12916576268034527
+    },
+    "escape_10s": {
+      "att": -0.2828522492018411,
+      "treated_rate": 0.2386058981233244,
+      "counterfactual_rate": 0.5214581473251655,
+      "ci95": [
+        -0.3314796764861114,
+        -0.229370640578328
+      ],
+      "p_two_sided": 0.0,
+      "raw_difference": -0.3213652001425716
+    },
+    "propensity": {
+      "treated_median": 0.20524475466527198,
+      "control_median": 0.07313446042822822,
+      "treated_below_0_05": 22
+    },
+    "balance": {
+      "pressure_m": {
+        "raw": 0.004,
+        "weighted": -0.015
+      },
+      "closing_mps": {
+        "raw": 0.148,
+        "weighted": 0.023
+      },
+      "closing_missing": {
+        "raw": -0.067,
+        "weighted": 0.003
+      },
+      "opp_within_5m": {
+        "raw": -0.223,
+        "weighted": -0.021
+      },
+      "opp_within_10m": {
+        "raw": -0.27,
+        "weighted": -0.004
+      },
+      "carrier_x": {
+        "raw": -0.048,
+        "weighted": -0.017
+      },
+      "carrier_abs_y": {
+        "raw": 0.387,
+        "weighted": 0.02
+      },
+      "start_regain": {
+        "raw": -0.041,
+        "weighted": -0.0
+      },
+      "start_restart": {
+        "raw": 0.173,
+        "weighted": 0.026
+      },
+      "score_diff": {
+        "raw": 0.034,
+        "weighted": 0.016
+      },
+      "nearest_support_m": {
+        "raw": 0.431,
+        "weighted": 0.015
+      },
+      "open_outfield_lanes": {
+        "raw": -0.527,
+        "weighted": -0.031
+      },
+      "open_forward_lanes": {
+        "raw": -0.036,
+        "weighted": -0.011
+      },
+      "gk_distance_m": {
+        "raw": -0.129,
+        "weighted": 0.01
+      },
+      "gk_x": {
+        "raw": 0.362,
+        "weighted": -0.026
+      },
+      "gk_lane_margin_s": {
+        "raw": 0.066,
+        "weighted": 0.014
+      },
+      "gk_time_on_ball_s": {
+        "raw": 0.057,
+        "weighted": 0.032
+      },
+      "gk_onward_exits": {
+        "raw": -0.212,
+        "weighted": 0.008
+      },
+      "gk_nearest_opp_m": {
+        "raw": 0.028,
+        "weighted": 0.045
+      }
+    }
+  },
+  "opp_within_5m": {
+    "n": 809,
+    "n_keeper_passes": 74,
+    "n_matches": 20,
+    "loss_5s": {
+      "att": -0.17766395866030643,
+      "treated_rate": 0.20270270270270271,
+      "counterfactual_rate": 0.3803666613630091,
+      "ci95": [
+        -0.3035128020135306,
+        -0.05263705712887551
+      ],
+      "p_two_sided": 0.004,
+      "raw_difference": -0.19865784151498436
+    },
+    "escape_10s": {
+      "att": -0.2503408224791113,
+      "treated_rate": 0.14864864864864866,
+      "counterfactual_rate": 0.39898947112775995,
+      "ci95": [
+        -0.3495947116440501,
+        -0.13623020880483944
+      ],
+      "p_two_sided": 0.0,
+      "raw_difference": -0.23910645339216766
+    },
+    "propensity": {
+      "treated_median": 0.17843838609826285,
+      "control_median": 0.05026243040137522,
+      "treated_below_0_05": 11
+    },
+    "balance": {
+      "pressure_m": {
+        "raw": 0.171,
+        "weighted": 0.009
+      },
+      "closing_mps": {
+        "raw": -0.023,
+        "weighted": -0.014
+      },
+      "closing_missing": {
+        "raw": -0.128,
+        "weighted": -0.027
+      },
+      "opp_within_5m": {
+        "raw": -0.446,
+        "weighted": -0.039
+      },
+      "opp_within_10m": {
+        "raw": -0.732,
+        "weighted": -0.045
+      },
+      "carrier_x": {
+        "raw": 0.2,
+        "weighted": -0.035
+      },
+      "carrier_abs_y": {
+        "raw": 0.231,
+        "weighted": 0.046
+      },
+      "start_regain": {
+        "raw": 0.014,
+        "weighted": 0.01
+      },
+      "start_restart": {
+        "raw": -0.069,
+        "weighted": -0.017
+      },
+      "score_diff": {
+        "raw": -0.164,
+        "weighted": 0.048
+      },
+      "nearest_support_m": {
+        "raw": 0.707,
+        "weighted": 0.093
+      },
+      "open_outfield_lanes": {
+        "raw": -0.59,
+        "weighted": -0.056
+      },
+      "open_forward_lanes": {
+        "raw": -0.048,
+        "weighted": -0.02
+      },
+      "gk_distance_m": {
+        "raw": -0.091,
+        "weighted": -0.066
+      },
+      "gk_x": {
+        "raw": 0.562,
+        "weighted": -0.035
+      },
+      "gk_lane_margin_s": {
+        "raw": 0.239,
+        "weighted": 0.025
+      },
+      "gk_time_on_ball_s": {
+        "raw": 0.424,
+        "weighted": 0.003
+      },
+      "gk_onward_exits": {
+        "raw": -0.291,
+        "weighted": -0.018
+      },
+      "gk_nearest_opp_m": {
+        "raw": 0.303,
+        "weighted": 0.017
+      }
+    }
+  },
+  "opp_5_10m": {
+    "n": 1085,
+    "n_keeper_passes": 165,
+    "n_matches": 20,
+    "loss_5s": {
+      "att": -0.1580730614177037,
+      "treated_rate": 0.07272727272727272,
+      "counterfactual_rate": 0.23080033414497642,
+      "ci95": [
+        -0.22760140656078662,
+        -0.09386914475746354
+      ],
+      "p_two_sided": 0.0,
+      "raw_difference": -0.1424901185770751
+    },
+    "escape_10s": {
+      "att": -0.3273421759389202,
+      "treated_rate": 0.19393939393939394,
+      "counterfactual_rate": 0.5212815698783141,
+      "ci95": [
+        -0.38535849798239996,
+        -0.24549660125453499
+      ],
+      "p_two_sided": 0.0,
+      "raw_difference": -0.33649538866930173
+    },
+    "propensity": {
+      "treated_median": 0.279265329444029,
+      "control_median": 0.08407839074869018,
+      "treated_below_0_05": 5
+    },
+    "balance": {
+      "pressure_m": {
+        "raw": 0.159,
+        "weighted": -0.014
+      },
+      "closing_mps": {
+        "raw": 0.221,
+        "weighted": -0.003
+      },
+      "closing_missing": {
+        "raw": -0.072,
+        "weighted": -0.005
+      },
+      "opp_within_5m": {
+        "raw": 0.0,
+        "weighted": 0.0
+      },
+      "opp_within_10m": {
+        "raw": -0.48,
+        "weighted": -0.033
+      },
+      "carrier_x": {
+        "raw": 0.021,
+        "weighted": -0.004
+      },
+      "carrier_abs_y": {
+        "raw": 0.293,
+        "weighted": 0.065
+      },
+      "start_regain": {
+        "raw": -0.048,
+        "weighted": 0.01
+      },
+      "start_restart": {
+        "raw": 0.206,
+        "weighted": 0.078
+      },
+      "score_diff": {
+        "raw": -0.028,
+        "weighted": -0.013
+      },
+      "nearest_support_m": {
+        "raw": 0.593,
+        "weighted": 0.039
+      },
+      "open_outfield_lanes": {
+        "raw": -0.472,
+        "weighted": -0.059
+      },
+      "open_forward_lanes": {
+        "raw": 0.072,
+        "weighted": -0.017
+      },
+      "gk_distance_m": {
+        "raw": -0.24,
+        "weighted": 0.037
+      },
+      "gk_x": {
+        "raw": 0.552,
+        "weighted": -0.022
+      },
+      "gk_lane_margin_s": {
+        "raw": 0.401,
+        "weighted": 0.019
+      },
+      "gk_time_on_ball_s": {
+        "raw": 0.346,
+        "weighted": 0.044
+      },
+      "gk_onward_exits": {
+        "raw": -0.347,
+        "weighted": 0.005
+      },
+      "gk_nearest_opp_m": {
+        "raw": 0.211,
+        "weighted": 0.07
+      }
+    }
+  },
+  "opp_over_10m": {
+    "n": 1247,
+    "n_keeper_passes": 134,
+    "n_matches": 20,
+    "loss_5s": {
+      "att": -0.07104983373187122,
+      "treated_rate": 0.03731343283582089,
+      "counterfactual_rate": 0.10836326656769212,
+      "ci95": [
+        -0.11723360995283419,
+        -0.016751406475687434
+      ],
+      "p_two_sided": 0.008,
+      "raw_difference": -0.05433077201593113
+    },
+    "escape_10s": {
+      "att": -0.22758487937198882,
+      "treated_rate": 0.34328358208955223,
+      "counterfactual_rate": 0.570868461461541,
+      "ci95": [
+        -0.34040886846490154,
+        -0.13271938638824857
+      ],
+      "p_two_sided": 0.0,
+      "raw_difference": -0.35482962545761754
+    },
+    "propensity": {
+      "treated_median": 0.20239463126282964,
+      "control_median": 0.05603210261908249,
+      "treated_below_0_05": 11
+    },
+    "balance": {
+      "pressure_m": {
+        "raw": -0.137,
+        "weighted": 0.017
+      },
+      "closing_mps": {
+        "raw": 0.048,
+        "weighted": -0.002
+      },
+      "closing_missing": {
+        "raw": -0.05,
+        "weighted": 0.013
+      },
+      "opp_within_5m": {
+        "raw": 0.0,
+        "weighted": 0.0
+      },
+      "opp_within_10m": {
+        "raw": 0.0,
+        "weighted": 0.0
+      },
+      "carrier_x": {
+        "raw": -0.28,
+        "weighted": 0.023
+      },
+      "carrier_abs_y": {
+        "raw": 0.602,
+        "weighted": 0.042
+      },
+      "start_regain": {
+        "raw": 0.173,
+        "weighted": -0.014
+      },
+      "start_restart": {
+        "raw": 0.228,
+        "weighted": 0.023
+      },
+      "score_diff": {
+        "raw": 0.253,
+        "weighted": 0.03
+      },
+      "nearest_support_m": {
+        "raw": 0.29,
+        "weighted": -0.044
+      },
+      "open_outfield_lanes": {
+        "raw": -0.501,
+        "weighted": -0.003
+      },
+      "open_forward_lanes": {
+        "raw": -0.114,
+        "weighted": 0.019
+      },
+      "gk_distance_m": {
+        "raw": -0.041,
+        "weighted": 0.029
+      },
+      "gk_x": {
+        "raw": 0.204,
+        "weighted": 0.039
+      },
+      "gk_lane_margin_s": {
+        "raw": -0.156,
+        "weighted": 0.08
+      },
+      "gk_time_on_ball_s": {
+        "raw": -0.342,
+        "weighted": 0.042
+      },
+      "gk_onward_exits": {
+        "raw": 0.013,
+        "weighted": 0.041
+      },
+      "gk_nearest_opp_m": {
+        "raw": -0.305,
+        "weighted": 0.058
+      }
+    }
+  }
+}

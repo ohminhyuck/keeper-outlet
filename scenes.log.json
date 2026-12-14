@@ -1,0 +1,111 @@
+{
+  "1874553": {
+    "scenes": 247,
+    "skipped": {}
+  },
+  "1886347": {
+    "scenes": 281,
+    "skipped": {
+      "incomplete_frame": 1
+    }
+  },
+  "1899585": {
+    "scenes": 243,
+    "skipped": {
+      "incomplete_frame": 1,
+      "tracking_outside_def_third": 2
+    }
+  },
+  "1925299": {
+    "scenes": 258,
+    "skipped": {
+      "tracking_outside_def_third": 2,
+      "incomplete_frame": 1
+    }
+  },
+  "1927964": {
+    "scenes": 361,
+    "skipped": {}
+  },
+  "1953632": {
+    "scenes": 253,
+    "skipped": {
+      "incomplete_frame": 2
+    }
+  },
+  "1959846": {
+    "scenes": 255,
+    "skipped": {
+      "tracking_outside_def_third": 1
+    }
+  },
+  "1986691": {
+    "scenes": 261,
+    "skipped": {}
+  },
+  "1996435": {
+    "scenes": 253,
+    "skipped": {
+      "tracking_outside_def_third": 1,
+      "incomplete_frame": 3
+    }
+  },
+  "1996436": {
+    "scenes": 191,
+    "skipped": {}
+  },
+  "2006229": {
+    "scenes": 241,
+    "skipped": {
+      "incomplete_frame": 1
+    }
+  },
+  "2006363": {
+    "scenes": 239,
+    "skipped": {
+      "tracking_outside_def_third": 3
+    }
+  },
+  "2007448": {
+    "scenes": 219,
+    "skipped": {}
+  },
+  "2007721": {
+    "scenes": 218,
+    "skipped": {}
+  },
+  "2010085": {
+    "scenes": 211,
+    "skipped": {}
+  },
+  "2011166": {
+    "scenes": 193,
+    "skipped": {
+      "incomplete_frame": 1,
+      "tracking_outside_def_third": 1
+    }
+  },
+  "2013725": {
+    "scenes": 272,
+    "skipped": {
+      "incomplete_frame": 3
+    }
+  },
+  "2015213": {
+    "scenes": 250,
+    "skipped": {
+      "tracking_outside_def_third": 2,
+      "incomplete_frame": 1
+    }
+  },
+  "2016236": {
+    "scenes": 261,
+    "skipped": {}
+  },
+  "2017461": {
+    "scenes": 193,
+    "skipped": {
+      "incomplete_frame": 2
+    }
+  }
+}
