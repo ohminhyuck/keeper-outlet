@@ -16,7 +16,7 @@ for ax, (y, title) in zip(axes, [('loss_5s', 'Lost the ball within 5 s'), ('esca
     x = np.arange(len(bands)); w = 0.36
     k = [r[b][y]['treated_rate'] for b, _ in bands]; c = [r[b][y]['counterfactual_rate'] for b, _ in bands]
     ax.bar(x - w/2 - 0.01, k, w, color=BLUE, label='Passed to the keeper')
-    ax.bar(x + w/2 + 0.01, c, w, color=GREY, label='Same scenes, estimated if passed elsewhere')
+    ax.bar(x + w/2 + 0.01, c, w, color=GREY, label='Similar scenes passed elsewhere (adjusted)')
     for xi, (b, _) in zip(x, bands):
         a = r[b][y]; top = max(a['treated_rate'], a['counterfactual_rate'])
         ax.text(xi, top + 0.025, f"{a['att']*100:+.0f} pts\n[{a['ci95'][0]*100:+.0f}, {a['ci95'][1]*100:+.0f}]",
