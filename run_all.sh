@@ -8,3 +8,4 @@ PYTHONPATH=src python src/ablation.py
 PYTHONPATH=src python src/keeper_choice.py
 PYTHONPATH=src python src/horizon_check.py
 python src/make_figure.py
+python src/keeper_next_action.py
