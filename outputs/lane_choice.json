@@ -1,0 +1,70 @@
+{
+  "all": {
+    "n": 3344,
+    "open_chosen": [
+      361,
+      2907
+    ],
+    "blocked_chosen": [
+      9,
+      437
+    ],
+    "distance_pressure": [
+      12.29,
+      2.32,
+      9.97
+    ],
+    "all_features": [
+      11.65,
+      4.2,
+      7.44
+    ]
+  },
+  "in_range": {
+    "n": 3335,
+    "open_chosen": [
+      361,
+      2907
+    ],
+    "blocked_chosen": [
+      9,
+      428
+    ],
+    "distance_pressure": [
+      12.3,
+      2.35,
+      9.95
+    ],
+    "all_features": [
+      11.68,
+      4.23,
+      7.45
+    ],
+    "ci95_rows_distance_pressure_full_cols_open_blocked_gap": [
+      [
+        [
+          10.28,
+          0.66,
+          7.81
+        ],
+        [
+          9.65,
+          1.21,
+          3.92
+        ]
+      ],
+      [
+        [
+          14.42,
+          4.41,
+          12.04
+        ],
+        [
+          13.64,
+          7.96,
+          10.51
+        ]
+      ]
+    ]
+  }
+}

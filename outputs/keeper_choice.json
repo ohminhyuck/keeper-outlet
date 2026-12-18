@@ -1,442 +1,336 @@
 {
-  "all_pressure": {
+  "all_scenes": {
     "n": 3141,
     "n_keeper_passes": 373,
     "n_matches": 20,
     "loss_5s": {
-      "att": -0.12754746734766811,
-      "treated_rate": 0.08579088471849866,
-      "counterfactual_rate": 0.21333835206616678,
+      "treated_rate": 0.06970509383378017,
+      "counterfactual_rate": 0.20287873642793613,
+      "att": -0.13317364259415598,
       "ci95": [
-        -0.1679377533037897,
-        -0.09256284071693707
+        -0.16654715777702433,
+        -0.1009689246090835
       ],
-      "p_two_sided": 0.0,
-      "raw_difference": -0.12916576268034527
+      "raw_difference": -0.13080068651304066,
+      "treated_events": 26
+    },
+    "loss_10s_ev": {
+      "treated_rate": 0.2868632707774799,
+      "counterfactual_rate": 0.4317928888262601,
+      "att": -0.1449296180487802,
+      "ci95": [
+        -0.18803106719127768,
+        -0.09739423366163076
+      ],
+      "raw_difference": -0.1206511800895721,
+      "treated_events": 107
+    },
+    "loss_20s_ev": {
+      "treated_rate": 0.6193029490616622,
+      "counterfactual_rate": 0.6397104238091965,
+      "att": -0.020407474747534356,
+      "ci95": [
+        -0.08341860629644525,
+        0.04051717601198327
+      ],
+      "raw_difference": 0.017785608021199772,
+      "treated_events": 231
     },
     "escape_10s": {
-      "att": -0.2828522492018411,
-      "treated_rate": 0.2386058981233244,
-      "counterfactual_rate": 0.5214581473251655,
+      "treated_rate": 0.1876675603217158,
+      "counterfactual_rate": 0.49662251346391295,
+      "att": -0.3089549531421972,
       "ci95": [
-        -0.3314796764861114,
-        -0.229370640578328
+        -0.3523468427499772,
+        -0.2654285720658623
       ],
-      "p_two_sided": 0.0,
-      "raw_difference": -0.3213652001425716
+      "raw_difference": -0.35062723736614543,
+      "treated_events": 70
+    },
+    "att_third": {
+      "treated_rate": 0.21715817694369974,
+      "counterfactual_rate": 0.24571880962560294,
+      "att": -0.028560632681903196,
+      "ci95": [
+        -0.08059073063554137,
+        0.020179373865660703
+      ],
+      "raw_difference": -0.05090540687132919,
+      "treated_events": 81
+    },
+    "shot": {
+      "treated_rate": 0.03753351206434316,
+      "counterfactual_rate": 0.06394662645269114,
+      "att": -0.026413114388347987,
+      "ci95": [
+        -0.047578205073011914,
+        -0.001667760215517953
+      ],
+      "raw_difference": -0.029663019727564355,
+      "treated_events": 14
+    },
+    "loss5_failed_first": {
+      "treated_rate": 0.005361930294906166,
+      "counterfactual_rate": 0.1050004068539278,
+      "att": -0.09963847655902162,
+      "ci95": [
+        -0.12049764923665787,
+        -0.07781742172343942
+      ],
+      "raw_difference": -0.10952246276867765,
+      "treated_events": 2
+    },
+    "loss5_after_success": {
+      "treated_rate": 0.064343163538874,
+      "counterfactual_rate": 0.09543538805860984,
+      "att": -0.03109222451973584,
+      "ci95": [
+        -0.06494544168184248,
+        0.0023170849822232733
+      ],
+      "raw_difference": -0.021278223744363,
+      "treated_events": 24
+    },
+    "loss_20s_ev_minus_loss_5s": {
+      "diff": 0.11276616784662163,
+      "ci95": [
+        0.04406523359337597,
+        0.18013504990136991
+      ]
     },
     "propensity": {
-      "treated_median": 0.20524475466527198,
-      "control_median": 0.07313446042822822,
-      "treated_below_0_05": 22
+      "treated_median": 0.19916711677847124,
+      "control_median": 0.0717602848564193
     },
-    "balance": {
-      "pressure_m": {
-        "raw": 0.004,
-        "weighted": -0.015
-      },
-      "closing_mps": {
-        "raw": 0.148,
-        "weighted": 0.023
-      },
-      "closing_missing": {
-        "raw": -0.067,
-        "weighted": 0.003
-      },
-      "opp_within_5m": {
-        "raw": -0.223,
-        "weighted": -0.021
-      },
-      "opp_within_10m": {
-        "raw": -0.27,
-        "weighted": -0.004
-      },
-      "carrier_x": {
-        "raw": -0.048,
-        "weighted": -0.017
-      },
-      "carrier_abs_y": {
-        "raw": 0.387,
-        "weighted": 0.02
-      },
-      "start_regain": {
-        "raw": -0.041,
-        "weighted": -0.0
-      },
-      "start_restart": {
-        "raw": 0.173,
-        "weighted": 0.026
-      },
-      "score_diff": {
-        "raw": 0.034,
-        "weighted": 0.016
-      },
-      "nearest_support_m": {
-        "raw": 0.431,
-        "weighted": 0.015
-      },
-      "open_outfield_lanes": {
-        "raw": -0.527,
-        "weighted": -0.031
-      },
-      "open_forward_lanes": {
-        "raw": -0.036,
-        "weighted": -0.011
-      },
-      "gk_distance_m": {
-        "raw": -0.129,
-        "weighted": 0.01
-      },
-      "gk_x": {
-        "raw": 0.362,
-        "weighted": -0.026
-      },
-      "gk_lane_margin_s": {
-        "raw": 0.066,
-        "weighted": 0.014
-      },
-      "gk_time_on_ball_s": {
-        "raw": 0.057,
-        "weighted": 0.032
-      },
-      "gk_onward_exits": {
-        "raw": -0.212,
-        "weighted": 0.008
-      },
-      "gk_nearest_opp_m": {
-        "raw": 0.028,
-        "weighted": 0.045
-      }
-    }
+    "max_abs_weighted_smd": 0.062
+  },
+  "loss_5s_risk_ratio": {
+    "rr": 0.34358008661267403,
+    "ci95": [
+      0.23810127923675264,
+      0.46465576379103785
+    ],
+    "e_value": 5.268633206247799,
+    "e_value_ci": 3.726785190343671
+  },
+  "first_pass_decomposition": {
+    "total": -0.13317364259415598,
+    "after_success_part": -0.03109222451973584,
+    "failed_first_part": -0.10208141807442014,
+    "share_failed_first": 0.7665286920589176
+  },
+  "first_scene_per_attack": {
+    "n": 1620,
+    "n_keeper_passes": 208,
+    "n_matches": 20,
+    "loss_5s": {
+      "treated_rate": 0.08653846153846154,
+      "counterfactual_rate": 0.21180384418376533,
+      "att": -0.1252653826453038,
+      "ci95": [
+        -0.17395978585488242,
+        -0.07337580034621634
+      ],
+      "raw_difference": -0.16346153846153846,
+      "treated_events": 18
+    },
+    "escape_10s": {
+      "treated_rate": 0.14423076923076922,
+      "counterfactual_rate": 0.46257806426341797,
+      "att": -0.31834729503264875,
+      "ci95": [
+        -0.3698441375624636,
+        -0.2629191665885105
+      ],
+      "raw_difference": -0.3451460013074744,
+      "treated_events": 30
+    },
+    "att_third": {
+      "treated_rate": 0.18269230769230768,
+      "counterfactual_rate": 0.22805268640811804,
+      "att": -0.04536037871581036,
+      "ci95": [
+        -0.10478115930031706,
+        0.014770190261809391
+      ],
+      "raw_difference": -0.046061233384179584,
+      "treated_events": 38
+    },
+    "shot": {
+      "treated_rate": 0.028846153846153848,
+      "counterfactual_rate": 0.05421646960915977,
+      "att": -0.025370315763005916,
+      "ci95": [
+        -0.055789898844085646,
+        0.006451978780839826
+      ],
+      "raw_difference": -0.022145347570276745,
+      "treated_events": 6
+    },
+    "propensity": {
+      "treated_median": 0.19716758449663166,
+      "control_median": 0.0777700772095684
+    },
+    "max_abs_weighted_smd": 0.041
+  },
+  "first_pass_successful_only": {
+    "n": 2652,
+    "n_keeper_passes": 371,
+    "n_matches": 20,
+    "loss_5s": {
+      "treated_rate": 0.0646900269541779,
+      "counterfactual_rate": 0.12863936953871608,
+      "att": -0.06394934258453817,
+      "ci95": [
+        -0.10640118313687319,
+        -0.023367720383228218
+      ],
+      "raw_difference": -0.039211770503077684,
+      "treated_events": 24
+    },
+    "propensity": {
+      "treated_median": 0.23443507430540605,
+      "control_median": 0.08261918846807917
+    },
+    "max_abs_weighted_smd": 0.07
   },
   "opp_within_5m": {
     "n": 809,
     "n_keeper_passes": 74,
     "n_matches": 20,
     "loss_5s": {
-      "att": -0.17766395866030643,
       "treated_rate": 0.20270270270270271,
-      "counterfactual_rate": 0.3803666613630091,
+      "counterfactual_rate": 0.3767420000878896,
+      "att": -0.17403929738518692,
       "ci95": [
-        -0.3035128020135306,
-        -0.05263705712887551
+        -0.28478995948582286,
+        -0.0504912834431316
       ],
-      "p_two_sided": 0.004,
-      "raw_difference": -0.19865784151498436
+      "raw_difference": -0.19185512042654898,
+      "treated_events": 15
     },
     "escape_10s": {
-      "att": -0.2503408224791113,
       "treated_rate": 0.14864864864864866,
-      "counterfactual_rate": 0.39898947112775995,
+      "counterfactual_rate": 0.38707359713371037,
+      "att": -0.23842494848506168,
       "ci95": [
-        -0.3495947116440501,
-        -0.13623020880483944
+        -0.3300920863169969,
+        -0.1227499006272672
       ],
-      "p_two_sided": 0.0,
-      "raw_difference": -0.23910645339216766
+      "raw_difference": -0.22005883434454862,
+      "treated_events": 11
+    },
+    "att_third": {
+      "treated_rate": 0.13513513513513514,
+      "counterfactual_rate": 0.20141521862994816,
+      "att": -0.06628008349481303,
+      "ci95": [
+        -0.15729137235790683,
+        0.03266386039631579
+      ],
+      "raw_difference": -0.04445670159955872,
+      "treated_events": 10
     },
     "propensity": {
-      "treated_median": 0.17843838609826285,
-      "control_median": 0.05026243040137522,
-      "treated_below_0_05": 11
+      "treated_median": 0.13264709796600133,
+      "control_median": 0.04963314866698236
     },
-    "balance": {
-      "pressure_m": {
-        "raw": 0.171,
-        "weighted": 0.009
-      },
-      "closing_mps": {
-        "raw": -0.023,
-        "weighted": -0.014
-      },
-      "closing_missing": {
-        "raw": -0.128,
-        "weighted": -0.027
-      },
-      "opp_within_5m": {
-        "raw": -0.446,
-        "weighted": -0.039
-      },
-      "opp_within_10m": {
-        "raw": -0.732,
-        "weighted": -0.045
-      },
-      "carrier_x": {
-        "raw": 0.2,
-        "weighted": -0.035
-      },
-      "carrier_abs_y": {
-        "raw": 0.231,
-        "weighted": 0.046
-      },
-      "start_regain": {
-        "raw": 0.014,
-        "weighted": 0.01
-      },
-      "start_restart": {
-        "raw": -0.069,
-        "weighted": -0.017
-      },
-      "score_diff": {
-        "raw": -0.164,
-        "weighted": 0.048
-      },
-      "nearest_support_m": {
-        "raw": 0.707,
-        "weighted": 0.093
-      },
-      "open_outfield_lanes": {
-        "raw": -0.59,
-        "weighted": -0.056
-      },
-      "open_forward_lanes": {
-        "raw": -0.048,
-        "weighted": -0.02
-      },
-      "gk_distance_m": {
-        "raw": -0.091,
-        "weighted": -0.066
-      },
-      "gk_x": {
-        "raw": 0.562,
-        "weighted": -0.035
-      },
-      "gk_lane_margin_s": {
-        "raw": 0.239,
-        "weighted": 0.025
-      },
-      "gk_time_on_ball_s": {
-        "raw": 0.424,
-        "weighted": 0.003
-      },
-      "gk_onward_exits": {
-        "raw": -0.291,
-        "weighted": -0.018
-      },
-      "gk_nearest_opp_m": {
-        "raw": 0.303,
-        "weighted": 0.017
-      }
-    }
+    "max_abs_weighted_smd": 0.076
   },
   "opp_5_10m": {
     "n": 1085,
     "n_keeper_passes": 165,
     "n_matches": 20,
     "loss_5s": {
-      "att": -0.1580730614177037,
-      "treated_rate": 0.07272727272727272,
-      "counterfactual_rate": 0.23080033414497642,
+      "treated_rate": 0.05454545454545454,
+      "counterfactual_rate": 0.21321625529914434,
+      "att": -0.1586708007536898,
       "ci95": [
-        -0.22760140656078662,
-        -0.09386914475746354
+        -0.21539214253027947,
+        -0.11009485814426062
       ],
-      "p_two_sided": 0.0,
-      "raw_difference": -0.1424901185770751
+      "raw_difference": -0.14436758893280632,
+      "treated_events": 9
     },
     "escape_10s": {
-      "att": -0.3273421759389202,
-      "treated_rate": 0.19393939393939394,
-      "counterfactual_rate": 0.5212815698783141,
+      "treated_rate": 0.12727272727272726,
+      "counterfactual_rate": 0.5132203962472476,
+      "att": -0.3859476689745203,
       "ci95": [
-        -0.38535849798239996,
-        -0.24549660125453499
+        -0.4539969112745589,
+        -0.3147522623284834
       ],
-      "p_two_sided": 0.0,
-      "raw_difference": -0.33649538866930173
+      "raw_difference": -0.3835968379446641,
+      "treated_events": 21
+    },
+    "att_third": {
+      "treated_rate": 0.18787878787878787,
+      "counterfactual_rate": 0.2391717371108408,
+      "att": -0.05129294923205294,
+      "ci95": [
+        -0.12817395172915477,
+        0.019724973153464064
+      ],
+      "raw_difference": -0.08603425559947298,
+      "treated_events": 31
     },
     "propensity": {
-      "treated_median": 0.279265329444029,
-      "control_median": 0.08407839074869018,
-      "treated_below_0_05": 5
+      "treated_median": 0.24877867956803001,
+      "control_median": 0.08496632351282837
     },
-    "balance": {
-      "pressure_m": {
-        "raw": 0.159,
-        "weighted": -0.014
-      },
-      "closing_mps": {
-        "raw": 0.221,
-        "weighted": -0.003
-      },
-      "closing_missing": {
-        "raw": -0.072,
-        "weighted": -0.005
-      },
-      "opp_within_5m": {
-        "raw": 0.0,
-        "weighted": 0.0
-      },
-      "opp_within_10m": {
-        "raw": -0.48,
-        "weighted": -0.033
-      },
-      "carrier_x": {
-        "raw": 0.021,
-        "weighted": -0.004
-      },
-      "carrier_abs_y": {
-        "raw": 0.293,
-        "weighted": 0.065
-      },
-      "start_regain": {
-        "raw": -0.048,
-        "weighted": 0.01
-      },
-      "start_restart": {
-        "raw": 0.206,
-        "weighted": 0.078
-      },
-      "score_diff": {
-        "raw": -0.028,
-        "weighted": -0.013
-      },
-      "nearest_support_m": {
-        "raw": 0.593,
-        "weighted": 0.039
-      },
-      "open_outfield_lanes": {
-        "raw": -0.472,
-        "weighted": -0.059
-      },
-      "open_forward_lanes": {
-        "raw": 0.072,
-        "weighted": -0.017
-      },
-      "gk_distance_m": {
-        "raw": -0.24,
-        "weighted": 0.037
-      },
-      "gk_x": {
-        "raw": 0.552,
-        "weighted": -0.022
-      },
-      "gk_lane_margin_s": {
-        "raw": 0.401,
-        "weighted": 0.019
-      },
-      "gk_time_on_ball_s": {
-        "raw": 0.346,
-        "weighted": 0.044
-      },
-      "gk_onward_exits": {
-        "raw": -0.347,
-        "weighted": 0.005
-      },
-      "gk_nearest_opp_m": {
-        "raw": 0.211,
-        "weighted": 0.07
-      }
-    }
+    "max_abs_weighted_smd": 0.079
   },
   "opp_over_10m": {
     "n": 1247,
     "n_keeper_passes": 134,
     "n_matches": 20,
     "loss_5s": {
-      "att": -0.07104983373187122,
-      "treated_rate": 0.03731343283582089,
-      "counterfactual_rate": 0.10836326656769212,
+      "treated_rate": 0.014925373134328358,
+      "counterfactual_rate": 0.09068788754462376,
+      "att": -0.0757625144102954,
       "ci95": [
-        -0.11723360995283419,
-        -0.016751406475687434
+        -0.11838458138946648,
+        -0.025236269725354664
       ],
-      "p_two_sided": 0.008,
-      "raw_difference": -0.05433077201593113
+      "raw_difference": -0.05874937978570757,
+      "treated_events": 2
     },
     "escape_10s": {
-      "att": -0.22758487937198882,
-      "treated_rate": 0.34328358208955223,
-      "counterfactual_rate": 0.570868461461541,
+      "treated_rate": 0.2835820895522388,
+      "counterfactual_rate": 0.560036331843042,
+      "att": -0.27645424229080323,
       "ci95": [
-        -0.34040886846490154,
-        -0.13271938638824857
+        -0.3884165398580071,
+        -0.1773280983164455
       ],
-      "p_two_sided": 0.0,
-      "raw_difference": -0.35482962545761754
+      "raw_difference": -0.38937388529052847,
+      "treated_events": 38
+    },
+    "att_third": {
+      "treated_rate": 0.29850746268656714,
+      "counterfactual_rate": 0.25011284687152674,
+      "att": 0.04839461581504041,
+      "ci95": [
+        -0.03325141566560505,
+        0.13086829637721584
+      ],
+      "raw_difference": -0.023145726891150742,
+      "treated_events": 40
     },
     "propensity": {
-      "treated_median": 0.20239463126282964,
-      "control_median": 0.05603210261908249,
-      "treated_below_0_05": 11
+      "treated_median": 0.18963134258011521,
+      "control_median": 0.052315264378027686
     },
-    "balance": {
-      "pressure_m": {
-        "raw": -0.137,
-        "weighted": 0.017
-      },
-      "closing_mps": {
-        "raw": 0.048,
-        "weighted": -0.002
-      },
-      "closing_missing": {
-        "raw": -0.05,
-        "weighted": 0.013
-      },
-      "opp_within_5m": {
-        "raw": 0.0,
-        "weighted": 0.0
-      },
-      "opp_within_10m": {
-        "raw": 0.0,
-        "weighted": 0.0
-      },
-      "carrier_x": {
-        "raw": -0.28,
-        "weighted": 0.023
-      },
-      "carrier_abs_y": {
-        "raw": 0.602,
-        "weighted": 0.042
-      },
-      "start_regain": {
-        "raw": 0.173,
-        "weighted": -0.014
-      },
-      "start_restart": {
-        "raw": 0.228,
-        "weighted": 0.023
-      },
-      "score_diff": {
-        "raw": 0.253,
-        "weighted": 0.03
-      },
-      "nearest_support_m": {
-        "raw": 0.29,
-        "weighted": -0.044
-      },
-      "open_outfield_lanes": {
-        "raw": -0.501,
-        "weighted": -0.003
-      },
-      "open_forward_lanes": {
-        "raw": -0.114,
-        "weighted": 0.019
-      },
-      "gk_distance_m": {
-        "raw": -0.041,
-        "weighted": 0.029
-      },
-      "gk_x": {
-        "raw": 0.204,
-        "weighted": 0.039
-      },
-      "gk_lane_margin_s": {
-        "raw": -0.156,
-        "weighted": 0.08
-      },
-      "gk_time_on_ball_s": {
-        "raw": -0.342,
-        "weighted": 0.042
-      },
-      "gk_onward_exits": {
-        "raw": 0.013,
-        "weighted": 0.041
-      },
-      "gk_nearest_opp_m": {
-        "raw": -0.305,
-        "weighted": 0.058
-      }
-    }
+    "max_abs_weighted_smd": 0.08
+  },
+  "stoppage_reasons_20s": {
+    "(0, 'corner_against')": 2,
+    "(0, 'free_kick_against')": 39,
+    "(0, 'goal_kick_against')": 52,
+    "(0, 'throw_in_against')": 194,
+    "(1, 'corner_against')": 2,
+    "(1, 'free_kick_against')": 8,
+    "(1, 'goal_kick_against')": 6,
+    "(1, 'throw_in_against')": 44
   }
 }
