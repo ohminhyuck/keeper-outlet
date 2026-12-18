@@ -61,3 +61,70 @@ def status(measures, key, complete, truncated):
     if not complete:
         return 'unobserved'
     return 'not_open_before_release' if truncated else 'not_open_full_window'
+
+
+# --- General-purpose public wrapper (exact same physics as evaluate) ---
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class PassLaneResult:
+    within_range: bool
+    is_open: bool | None
+    lane_margin_s: float | None
+    receiver_time_s: float | None
+    pass_distance_m: float
+
+
+def evaluate_pass_lane(
+    passer_xy,
+    receiver_xy,
+    opp_xy,
+    opp_vel=None,
+    *,
+    scenario='main',
+    ball_speed_mps=None,
+    reaction_s=None,
+    opp_speed_mps=None,
+    samples=40,
+):
+    """Evaluate any passer-to-receiver ground pass using dynamic_lane.evaluate."""
+    def pair(value, velocity=False):
+        x, y = map(float, value)
+        if velocity:
+            x, y = (0.0 if math.isnan(a) else a for a in (x, y))
+        if not (math.isfinite(x) and math.isfinite(y)):
+            raise ValueError("Expected two finite coordinates")
+        return x, y
+
+    p_xy, r_xy = pair(passer_xy), pair(receiver_xy)
+    dist = math.hypot(r_xy[0] - p_xy[0], r_xy[1] - p_xy[1])
+    if not isinstance(samples, int) or isinstance(samples, bool) or samples < 1:
+        raise ValueError("samples must be a positive integer")
+    if scenario not in SCENARIOS:
+        raise ValueError(f"Unknown scenario: {scenario}")
+    sc = dict(SCENARIOS[scenario])
+    for key, value in (("ball", ball_speed_mps), ("react", reaction_s), ("vmax", opp_speed_mps)):
+        if value is not None:
+            sc[key] = float(value)
+        if not math.isfinite(sc[key]) or sc[key] < 0 or (key != "react" and sc[key] == 0):
+            raise ValueError(f"Invalid {key} parameter")
+    opps_pos = [pair(o) for o in opp_xy]
+    opps_vel = ([(0.0, 0.0)] * len(opps_pos) if opp_vel is None
+                else [pair(v, True) for v in opp_vel])
+    if len(opps_pos) != len(opps_vel):
+        raise ValueError("opp_vel must have one velocity per opponent")
+    if not opps_pos:
+        if dist == 0 or dist > MAX_DIST:
+            return PassLaneResult(False, None, None, None, dist)
+        return PassLaneResult(True, True, math.inf, math.inf, dist)
+
+    raw = evaluate(p_xy, r_xy, list(zip(opps_pos, opps_vel)), sc, samples=samples)
+    is_open = None if raw['intercepted'] is None else (not raw['intercepted'])
+    return PassLaneResult(
+        within_range=raw['within_range'],
+        is_open=is_open,
+        lane_margin_s=raw['lane_margin_s'],
+        receiver_time_s=raw['keeper_time_s'],
+        pass_distance_m=dist,
+    )

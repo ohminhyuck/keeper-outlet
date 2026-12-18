@@ -62,33 +62,33 @@ def positions(record, sign, players):
 
 
 def outcomes(event, team, possessions):
-    """Escape = a same-team possession starting outside the defensive third (or this
-    possession ending outside it) within 10 s, before any opponent possession or stoppage.
-    Loss = an opponent possession starting within 5 s, or a stoppage awarded against us."""
-    f0 = int(event['frame_start'])
-    escape = event['third_end'] in ('middle_third', 'attacking_third')
-    loss = False
-    stopped = bool(event['game_interruption_after'])
-    if event['game_interruption_after'].endswith('_against'):
-        loss = True
-    for e in possessions:
-        fs = int(e['frame_start'])
-        if fs <= f0 or e['period'] != event['period']:
-            continue
-        if fs > f0 + ESCAPE_HORIZON:
+    """Use observed possession endpoints. Stoppage time is a proxy, not ball-out time."""
+    start = int(event['frame_start'])
+    escape = loss = False
+    def stream():
+        yield event
+        for row in possessions:
+            if row['period'] != event['period'] or int(row['frame_start']) <= start:
+                continue
+            if int(row['frame_start']) - start > max(ESCAPE_HORIZON, LOSS_HORIZON):
+                break
+            if row.get('game_interruption_before'):
+                break
+            yield row
+
+    for row in stream():
+        s = int(row['frame_start']) - start
+        f = int(row['frame_end']) - start
+        if int(row['team_id']) != team:
+            loss = s <= LOSS_HORIZON
             break
-        if int(e['team_id']) != team:
-            if fs <= f0 + LOSS_HORIZON:
-                loss = True
-            break
-        if stopped:
-            break
-        if e['third_start'] in ('middle_third', 'attacking_third') or e['third_end'] in ('middle_third', 'attacking_third'):
+        outside = ('middle_third', 'attacking_third')
+        if ((s <= ESCAPE_HORIZON and row['third_start'] in outside) or
+                (f <= ESCAPE_HORIZON and row['third_end'] in outside)):
             escape = True
-        if e['game_interruption_after']:
-            if e['game_interruption_after'].endswith('_against') and fs <= f0 + LOSS_HORIZON:
-                loss = True
-            stopped = True
+        if row['game_interruption_after']:
+            loss = f <= LOSS_HORIZON and row['game_interruption_after'].endswith('_against')
+            break
     return escape, loss
 
 
@@ -165,8 +165,12 @@ def process_match(data_dir, match_id):
         # keeper structure
         gk_r = evaluate_lane(c[:2], gk[:2], opp_pv, main)
         gk_open = bool(gk_r['within_range'] and not gk_r['intercepted'])
-        exits = sum(1 for v in mates.values() if v[0] >= gk[0] + 5 and hyp(gk, v) <= MAX_PASS
-                    and clearance(gk[:2], v[:2], opp_xy) > 2)
+        # keeper's onward options: same moving-opponent lane model as every other lane
+        exits = 0
+        for v in mates.values():
+            if v[0] >= gk[0] + 5 and hyp(gk, v) <= MAX_PASS:
+                r = evaluate_lane(gk[:2], v[:2], opp_pv, main)
+                exits += int(r['within_range'] and not r['intercepted'])
         nearest_to_gk = min(hyp(gk, v) for v in opp.values())
         escape, loss = outcomes(e, team, possessions)
         target = int(e['player_targeted_id']) if e['player_targeted_id'] else None
